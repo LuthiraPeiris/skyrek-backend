@@ -1,11 +1,11 @@
 import express from 'express'
-import { createProduct, deleteProduct, getProducts, updateProduct } from '../controllers/productController.js'
+import { createProduct, deleteProduct, updateProduct } from '../controllers/productController.js'
 
 const productRouter = express.Router()
 
 
 
-productRouter.get("/", getProducts)
+
 productRouter.post("/", createProduct)
 
 productRouter.delete("/", deleteProduct)
